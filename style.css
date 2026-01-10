@@ -21,7 +21,7 @@ body {
     padding: 40px;
     text-align: left;
     display: flex;
-    align-items: left;
+    align-items: flex-start;
     flex-direction: column;
     gap: 32px;
 }
@@ -34,7 +34,7 @@ body {
 }
 
 .recipe_title {
-    font-family: 'Young Serif', sans-serif;
+    font-family: 'Young Serif', serif;
     font-weight: 400;
     color: hsl(24, 5%, 18%);
     margin-bottom: 24px;
@@ -82,7 +82,7 @@ strong {
 }
 
 .title_two {
-    font-family: 'Young Serif', sans-serif;
+    font-family: 'Young Serif', serif;
     font-weight: 400;
     font-size: 28px;
     color: hsl(14, 45%, 36%);
